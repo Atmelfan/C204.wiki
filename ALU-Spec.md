@@ -14,3 +14,7 @@
 **NOP, no operation**
 
 Does nothing
+
+**MOV, copy A**
+
+Outputs A input to C
