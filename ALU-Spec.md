@@ -17,4 +17,4 @@ Does nothing
 
 **MOV, copy A**
 
-Outputs A input to C
+Copies A to C
