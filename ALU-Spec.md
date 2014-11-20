@@ -13,7 +13,7 @@
 # Operations
 **NOP, no operation**
 
-Does nothing
+Does nothing. It should not write anything to C.
 
 **MOV, copy A**
 
