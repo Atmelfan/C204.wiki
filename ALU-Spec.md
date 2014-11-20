@@ -11,5 +11,5 @@
 - carry_out: Carry output
 
 # Operations
-## NOP, no operation
+### NOP, no operation
 Does nothing
