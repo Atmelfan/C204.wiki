@@ -7,10 +7,9 @@
 - carry_in: Carry input
 
 # Outputs
-* C[8..0]: Operation result
-* carry_out: Carry output
+- C[8..0]: Operation result
+- carry_out: Carry output
 
 # Operations
-> NOP, no operation
-
-> Does nothing
+## NOP, no operation
+Does nothing
