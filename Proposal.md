@@ -1,14 +1,31 @@
-610tastic
+A basic microprocessor.
+
 # Step 1
 Making the ALU and Decoder
-``
+
 ## ALU:
+
+###Inputs/outputs:
+* A = A operand input (8 bit)
+* B = B operand input (8 bit)
+* C = Result output (8 bit)
+* OP = operation input (4 bit)
 
 ### Character explanations: 
 
 [ ] means available as intermediate. 
 
 +address means instruction is 2 words. First word is the instruction, the second word is the address to be loaded into PC.
+
+### Instruction format:
+Each instruction is 16bit wide.
+1 instruction = iiii-eeee-aaaa-bbbb (16 bit)
+
+i = operation bit
+e = intermediate high bit
+a = A address bit
+b = B address bit
+
 
 ### Instructions:
 
@@ -73,6 +90,5 @@ Making the Fetchy, program memory
 ## FETCHY:
 
 Fetchy has the function of reading program memory and passes to the decoder or the PC if it should jump. PC is a counter which is used to pass the address to the program memory.
-
 
 
