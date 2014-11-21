@@ -14,31 +14,41 @@ Making the ALU and Decoder
 
 _Add <a>, b_
 
+b + a -> b
 Adds a to b
 
 _Sub <a>, b_
 
+b - a -> b
 Subtracts a from b
 
 _Or <a>, b_
 
+b | a -> b
 Logical or
 
 _Not a, b_
 
+a' -> b
 Logical Not
 
 _Xor a, b_
 
+b ^ a -> b
 Logical Xor
 
 _Micke <a>, b_
 
+a -> b
 Copy a to b
 
 _Jmp +address_
 
 Jumps to specified address. (note: address is next word)
+
+_Sixten a, b_
+
+(cos a)^2 + (sin a)^2 -> b
 
 ## DECODER:
 
