@@ -12,7 +12,6 @@ Making the ALU and Decoder
 * OP = operation input (4 bit)
 
 ### Character explanations: 
-
 [ ] means available as intermediate. 
 
 +address means instruction is 2 words. First word is the instruction, the second word is the address to be loaded into PC.
@@ -28,7 +27,6 @@ b = B address bit
 
 
 ### Instructions:
-
 _Add [a], b_
 
 b + a -> b
@@ -68,7 +66,6 @@ _Sixten a, b_
 (cos a)^2 + (sin a)^2 -> b
 
 ## DECODER:
-
 Splits the instructions to different parts:
 * B-adress: address to B-register (4 bit)
 * A-adress: address to A-register (4 bit)
@@ -80,15 +77,12 @@ Splits the instructions to different parts:
 # Step 2
 
 ## REGISTER:
-
 Add 16 registers (because the address is 4 bit) and it should have 2x8 reading-ports and one 8-bit writing-port. These are connected to the ALU’s A, B & C ports.  
  
 # Step 3
-
 Making the Fetchy, program memory
 
 ## FETCHY:
-
 Fetchy has the function of reading program memory and passes to the decoder or the PC if it should jump. PC is a counter which is used to pass the address to the program memory.
 
 
