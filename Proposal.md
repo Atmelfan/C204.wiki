@@ -6,13 +6,13 @@ Making the ALU and Decoder
 
 ### Character explanations: 
 
-< > means available as intermediate. 
+[ ] means available as intermediate. 
 
 +address means instruction is 2 words. First word is the instruction, the second word is the address to be loaded into PC.
 
 ### Instructions:
 
-_Add <<a>>, b_
+_Add [a], b_
 
 b + a -> b
 Adds a to b
