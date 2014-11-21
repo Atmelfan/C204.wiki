@@ -1,7 +1,7 @@
 610tastic
 # Step 1
 Making the ALU and Decoder
-
+``
 ## ALU:
 
 ### Character explanations: 
@@ -12,7 +12,7 @@ Making the ALU and Decoder
 
 ### Instructions:
 
-_Add <a>, b_
+_Add <<a>>, b_
 
 b + a -> b
 Adds a to b
