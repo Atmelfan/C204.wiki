@@ -1,6 +1,6 @@
 A basic microprocessor.
 
-# Step 1
+# Step I
 Making the ALU and Decoder
 
 ## ALU:
@@ -74,12 +74,12 @@ Splits the instructions to different parts:
 * OP: 4 bit OPERATION-code for ALU.
 
 
-# Step 2
+# Step II
 
 ## REGISTER:
 Add 16 registers (because the address is 4 bit) and it should have 2x8 reading-ports and one 8-bit writing-port. These are connected to the ALU’s A, B & C ports.  
  
-# Step 3
+# Step III
 Making the Fetchy, program memory
 
 ## FETCHY:
