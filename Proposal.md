@@ -17,12 +17,12 @@ _Add [a], b_
 b + a -> b
 Adds a to b
 
-_Sub <a>, b_
+_Sub [a], b_
 
 b - a -> b
 Subtracts a from b
 
-_Or <a>, b_
+_Or [a], b_
 
 b | a -> b
 Logical or
@@ -37,7 +37,7 @@ _Xor a, b_
 b ^ a -> b
 Logical Xor
 
-_Micke <a>, b_
+_Micke [a], b_
 
 a -> b
 Copy a to b
