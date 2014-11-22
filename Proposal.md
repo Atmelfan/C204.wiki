@@ -20,10 +20,10 @@ Making the ALU and Decoder
 Each instruction is 16bit wide.
 1 instruction = iiii-eeee-aaaa-bbbb (16 bit)
 
-i = operation bit
-e = intermediate high bit
-a = A address bit
-b = B address bit
+i = operation bit,
+e = intermediate high bit,
+a = A address bit,
+b = B address bit,
 
 
 ### Instructions:
