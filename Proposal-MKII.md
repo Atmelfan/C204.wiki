@@ -1,4 +1,4 @@
-A basic microprocessor (SXT8C204) in VHDL and Altera DE1 dev board.
+A basic microprocessor (SIXTEN8C204) in VHDL and Altera DE1 dev board.
 
 ![the SXT8C204 microprocessor](http://i57.tinypic.com/orqr1z.png)
 
