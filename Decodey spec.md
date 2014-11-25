@@ -15,6 +15,6 @@
     asel = aaaa  
     bsel = bbbb  
     intermediate = iiii & aaaa  
-    op = 0ppp  
+    op = pppp  
     muxsel = m  
     extended = '1' when ppp = JMP else '0'
