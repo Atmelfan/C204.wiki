@@ -10,11 +10,11 @@
 * extended: Fetchy should ignore next word
 
 # Decoding: 
-1 instruction = mppp-iiii-aaaa-bbbb  
-
-asel = aaaa  
-bsel = bbbb  
-intermediate = iiii & aaaa  
-op = 0ppp  
-muxsel = m  
-extended = '1' when ppp = JMP else '0'
+    1 instruction = mppp-iiii-aaaa-bbbb  
+    
+    asel = aaaa  
+    bsel = bbbb  
+    intermediate = iiii & aaaa  
+    op = 0ppp  
+    muxsel = m  
+    extended = '1' when ppp = JMP else '0'
