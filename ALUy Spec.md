@@ -1,4 +1,4 @@
-8bit alu
+8bit asynchronus alu
 
 # Inputs
 - A[7..0]: A operand input
