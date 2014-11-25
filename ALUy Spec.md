@@ -1,20 +1,35 @@
 8bit alu
 
 # Inputs
-- A[8..0]: A operand input
-- B[8..0]: B operand input
-- op[8..0]: Operation input
-- carry_in: Carry input
+- A[7..0]: A operand input
+- B[7..0]: B operand input
+- OP[3..0]: Operation to perform
 
 # Outputs
-- C[8..0]: Operation result
-- carry_out: Carry output
+- C[7..0]: Operation result
+- wr: write to register
+- jmp: load next word into pc
 
 # Operations
-**NOP, no operation**
+0x0, NOP  
+  Do nothing
+  WR = 0
+  JMP = 0
+  C = don't care
+0x1, ADD a b
+  Add a to b
+  WR = 1
+  JMP = 0
+  C = B + A
+0x2, SUB a b
+  Subtract a from b
+  WR = 1
+  JMP = 0
+  C = B - A
+0x3, AND a b
+  Logical a and b
+  WR = 1
+  JMP = 0
+  C = A and B
 
-Does nothing. It should not write anything to C.
 
-**MOV, copy A**
-
-Copies A to C
