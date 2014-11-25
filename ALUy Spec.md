@@ -31,5 +31,29 @@
       WR = 1  
       JMP = 0  
       C = A and B  
-
+    0x4, OR a b
+      Logical a or b
+      WR = 1
+      JMP = 0
+      C = A or B
+    0x5, NOT a b
+      Logical not a
+      WR = 1
+      JMP = 0
+      C = not A
+    0x6, XOR a b
+      Logical a xor b
+      WR = 1
+      JMP = 0
+      C = A xor B
+    0x7, MICKE a b
+      Copy a to b
+      WR = 1
+      JMP = 0
+      C = A
+    0x8, JMP a b
+      Jump if a equals b
+      WR = 0
+      JMP = (A == B)
+      C = don't care
 
