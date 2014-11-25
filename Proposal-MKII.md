@@ -11,13 +11,8 @@ SXT8C204 should contain:
 And be able to:
 
 1. Perform simple calculations and logic
-
 2. "Jump" around the program to perform loops, etc. 
-
 3. Work with registers
-
 4. Execute program from a program memory. 
-
 5. Simple I/O.
-
 6. Do advanced trigonometric function with the "Sixten" instruction. This is also known as the "6-10 experience".
