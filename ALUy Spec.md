@@ -11,25 +11,25 @@
 - jmp: load next word into pc
 
 # Operations
-0x0, NOP  
-  Do nothing  
-  WR = 0  
-  JMP = 0  
-  C = don't care  
-0x1, ADD a b  
-  Add a to b  
-  WR = 1  
-  JMP = 0  
-  C = B + A  
-0x2, SUB a b  
-  Subtract a from b  
-  WR = 1  
-  JMP = 0  
-  C = B - A  
-0x3, AND a b  
-  Logical a and b  
-  WR = 1  
-  JMP = 0  
-  C = A and B  
+    0x0, NOP  
+      Do nothing  
+      WR = 0  
+      JMP = 0  
+      C = don't care  
+    0x1, ADD a b  
+      Add a to b  
+      WR = 1  
+      JMP = 0  
+      C = B + A  
+    0x2, SUB a b  
+      Subtract a from b  
+      WR = 1  
+      JMP = 0  
+      C = B - A  
+    0x3, AND a b  
+      Logical a and b  
+      WR = 1  
+      JMP = 0  
+      C = A and B  
 
 
