@@ -5,9 +5,7 @@ A basic microprocessor (SIXTEN8C204) in VHDL and Altera DE1 dev board.
 SXT8C204 should contain:
 
 1. An ALU capable of simple arithmic and logic operations
-
 2. Registers to work with
-
 3. Program memory to execute from
 
 And be able to:
